@@ -1,2 +1,2 @@
 # Customer_behavior_analysis_project
-customer shopping behavior project using Python for EDA and data cleaning, SQL for querying databases, and Power BI for building interactive dashboards
+This project focuses on analyzing customer shopping behavior using an end-to-end data analytics workflow. The dataset is first loaded and processed in Python, where Exploratory Data Analysis (EDA) and data cleaning are performed to understand patterns, trends, and data quality. After preprocessing, the cleaned data is stored and analyzed using SQL queries in databases PostgreSQLServer to extract meaningful insights. The processed data is then visualized through an interactive Power BI dashboard to highlight key metrics, customer trends, and business insights
